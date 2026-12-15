@@ -36,11 +36,10 @@
           `<div class="case-card__meta"><span>${esc(p.categoria)}</span><span>${esc(p.anno)}</span></div>` +
           `<h3>${esc(p.titolo)}</h3>` +
           `<p>${esc(p.sintesi)}</p>` +
-          `<button type="button" class="case-card__btn" data-case-open="${esc(p.id)}">Approfondivi caso &rarr;</button>` +
+          `<button type="button" class="case-card__btn" data-case-open="${esc(p.id)}">Approfondisci caso &rarr;</button>` +
           `</div></article>`
       )
-      .join("")
-      .replace("Approfondivi", "Approfondisci");
+      .join("");
   }
 
   if (filtersEl && typeof PROGETTI !== "undefined") {
