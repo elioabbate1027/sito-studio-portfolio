@@ -27,3 +27,13 @@ python3 -m http.server 8000
 
 ## Licenza
 Distribuito con licenza [MIT](LICENSE).
+
+---
+
+## Tutti i template della suite
+| Caso d'uso | Repository | Demo live |
+|---|---|---|
+| **Attività locali, negozi, ristoranti e laboratori** | [sito-della-tua-attivita](https://github.com/elioabbate1027/sito-della-tua-attivita) | [Demo](https://elioabbate1027.github.io/sito-della-tua-attivita/) |
+| **Aziende & Industrie B2B** | [sito-azienda-b2b](https://github.com/elioabbate1027/sito-azienda-b2b) | [Demo](https://elioabbate1027.github.io/sito-azienda-b2b/) |
+| **Studi Professionali & Casi Studio** *(questo repo)* | [sito-studio-portfolio](https://github.com/elioabbate1027/sito-studio-portfolio) | [Demo](https://elioabbate1027.github.io/sito-studio-portfolio/) |
+| **Portfolio Personale** | [sito-portfolio-personale](https://github.com/elioabbate1027/sito-portfolio-personale) | [Demo](https://elioabbate1027.github.io/sito-portfolio-personale/) |
