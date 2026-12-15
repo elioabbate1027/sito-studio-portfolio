@@ -89,15 +89,18 @@
     const closeMenu = () => {
       menu.hidden = true;
       menuBtn.setAttribute("aria-expanded", "false");
+      menuBtn.setAttribute("aria-label", "Apri il menu");
       document.documentElement.classList.remove("is-menu-open");
     };
     menuBtn.addEventListener("click", () => {
       const opening = menu.hidden;
       menu.hidden = !opening;
       menuBtn.setAttribute("aria-expanded", String(opening));
+      menuBtn.setAttribute("aria-label", opening ? "Chiudi il menu" : "Apri il menu");
       document.documentElement.classList.toggle("is-menu-open", opening);
     });
     menu.querySelectorAll("a").forEach((a) => a.addEventListener("click", closeMenu));
+    window.matchMedia("(min-width: 1021px)").addEventListener("change", (e) => { if (e.matches && !menu.hidden) closeMenu(); });
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape" && !menu.hidden) { closeMenu(); menuBtn.focus(); }
     });
@@ -128,24 +131,26 @@
       mSolution.textContent = item.soluzione;
       mResult.textContent = item.risultato;
       modal.hidden = false;
+      document.querySelectorAll("header, main, footer").forEach((el) => { el.inert = true; });
       document.documentElement.classList.add("is-locked");
       closeBtn.focus();
     }
 
-    function closeCase() {
+    function closeCase(restoreFocus = true) {
       if (modal.hidden) return;
       modal.hidden = true;
+      document.querySelectorAll("header, main, footer").forEach((el) => { el.inert = false; });
       document.documentElement.classList.remove("is-locked");
-      if (lastTrigger && lastTrigger.focus) lastTrigger.focus();
+      if (restoreFocus && lastTrigger && lastTrigger.focus) lastTrigger.focus();
     }
 
     document.addEventListener("click", (e) => {
       const btn = e.target.closest("[data-case-open]");
       if (btn) openCase(btn.dataset.caseOpen, btn);
     });
-    closeBtn.addEventListener("click", closeCase);
-    modal.querySelector(".case-modal__backdrop").addEventListener("click", closeCase);
-    ctaBtn.addEventListener("click", closeCase);
+    closeBtn.addEventListener("click", () => closeCase(true));
+    modal.querySelector(".case-modal__backdrop").addEventListener("click", () => closeCase(true));
+    ctaBtn.addEventListener("click", () => closeCase(false));
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape" && !modal.hidden) closeCase();
     });
