@@ -1,0 +1,29 @@
+# Sito Studio Professionale & Portfolio (AI-Ready Starter)
+
+Template statico open source (HTML, CSS, JavaScript vanilla) pensato per **studi professionali** (avvocati, commercialisti, architetti, consulenti) e **portfolio personali** — pronto per essere personalizzato a mano oppure **direttamente da un'AI** (Claude, ChatGPT, Antigravity, Cursor).
+
+- **Demo live (GitHub Pages):** https://elioabbate1027.github.io/sito-studio-portfolio/
+
+## Caratteristiche principali
+- **Struttura per professionisti:** aree di competenza, **casi studio / progetti filtrabili per categoria** con scheda modale (*Sfida, Soluzione, Risultato*), sezione Team/Chi sono, Metodo di lavoro in 3 fasi e contatti con PEC/Albo.
+- **Zero dipendenze / zero tracker:** 100% file statici, font locali in [`font/`](font/), nessun cookie di profilazione.
+- **Selettore Tema demo (`tema-demo.js`):** 4 palette editoriali (WCAG AA) e 3 stili tipografici con pulsante *"Copia CSS :root"* (disattivabile con `demoTema: false` in [`dati.js`](dati.js)).
+- **Pannello Accessibilità locale (`accessibilita.js`):** dimensione testo, alto contrasto, riduci animazioni, evidenzia link (disattivabile con `accessibilitaWidget: false`).
+- **Foto reali pronte per il web:** aggiungi le foto dei tuoi progetti o dello studio in [`img/`](img/) ed esegui `python3 scripts/ottimizza_foto.py`.
+
+## Come usarlo con l'AI
+1. Clona il repository:
+   ```bash
+   git clone https://github.com/elioabbate1027/sito-studio-portfolio.git
+   cd sito-studio-portfolio
+   ```
+2. Apri la cartella con la tua AI preferita e chiedi:
+   > *"Leggi `PROMPT.md` e personalizza questo sito per il mio studio / portfolio."*
+
+## Anteprima locale
+```bash
+python3 -m http.server 8000
+```
+
+## Licenza
+Distribuito con licenza [MIT](LICENSE).

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Studio Bianchi &amp; Partners | Sito Demo Studio e Portfolio</title>
+<meta name="description" content="Template statico open source per studi professionali (avvocati, commercialisti, architetti, consulenti) e portfolio: aree di competenza, casi studio filtrabili, team e consulenze.">
+<meta name="theme-color" content="#1f2421">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<link rel="preload" href="font/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="font/jost-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stile.css">
+</head>
+<body>
+
+<a class="skip" href="#competenze">Salta al contenuto</a>
+
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="Studio Bianchi & Partners, torna all'inizio">
+    <img class="brand__logo" src="img/logo-light.svg" alt="" width="40" height="40">
+    <span class="brand__text">
+      <span class="brand__kicker">Consulenza &amp; Progettazione</span>
+      <span class="brand__name">Studio Bianchi &amp; Partners</span>
+    </span>
+  </a>
+  <nav class="site-nav" aria-label="Principale">
+    <a href="#competenze">Competenze</a>
+    <a href="#progetti">Casi studio</a>
+    <a href="#studio">Lo studio</a>
+    <a href="#contatti">Contatti</a>
+  </nav>
+  <a class="header-cta" href="#contatti">Prenota consulenza</a>
+  <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="menu" aria-label="Apri il menu">
+    <span></span><span></span>
+  </button>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menu">
+    <a href="#competenze">Competenze</a>
+    <a href="#progetti">Casi studio</a>
+    <a href="#studio">Lo studio</a>
+    <a href="#contatti">Contatti</a>
+  </nav>
+  <div class="menu__foot">
+    <p>Corso Garibaldi 18, 43121 Parma (PR)</p>
+    <p><a href="mailto:segreteria@esempio-studio.it">segreteria@esempio-studio.it</a> · <a href="tel:+390521000000">+39 0521 000 000</a></p>
+  </div>
+</div>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero__inner">
+        <p class="eyebrow">Studio Professionale &amp; Portfolio</p>
+        <h1 class="hero__title" id="hero-title">Competenza e <em>metodo</em> al servizio dei tuoi progetti.</h1>
+        <p class="hero__lead">Affianchiamo imprese, enti e privati con consulenza mirata, progettazione e tutela operativa. Un approccio chiaro, misurabile e costruito su ogni singolo incarico.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#contatti">Prenota una consulenza</a>
+          <a class="btn btn--outline" href="#progetti">Esplora i casi studio</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="competenze" aria-labelledby="competenze-title">
+    <div class="wrap">
+      <p class="eyebrow">Aree di Attività</p>
+      <h2 class="section-title" id="competenze-title">Competenze principali</h2>
+      <p class="section-lead">Ogni incarico parte da un'analisi concreta degli obiettivi e si sviluppa con un referente dedicato.</p>
+      <div class="practice-grid" id="griglia-competenze"></div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="progetti" aria-labelledby="progetti-title">
+    <div class="wrap">
+      <div class="cases-head">
+        <div>
+          <p class="eyebrow">Esperienza sul Campo</p>
+          <h2 class="section-title" id="progetti-title">Casi studio e progetti</h2>
+        </div>
+        <div class="filters" id="filtri-progetti" role="group" aria-label="Filtra casi studio per categoria"></div>
+      </div>
+      <div class="case-grid" id="griglia-progetti"></div>
+    </div>
+  </section>
+
+  <section class="section" id="studio" aria-labelledby="studio-title">
+    <div class="wrap">
+      <p class="eyebrow">Persone e Approccio</p>
+      <h2 class="section-title" id="studio-title">Lo studio e il nostro metodo</h2>
+      <div class="studio-grid">
+        <div class="team-grid" id="griglia-team"></div>
+        <aside class="method-box" id="lista-metodo" aria-label="Metodo di lavoro"></aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contatti" aria-labelledby="contatti-title">
+    <div class="wrap">
+      <div class="contact-box">
+        <div>
+          <p class="eyebrow" style="color:var(--blush)">Primo Colloquio</p>
+          <h2 class="section-title" id="contatti-title">Parliamo del tuo incarico</h2>
+          <p>Scrivici per fissare un incontro in studio o in videocall: riceverai una prima valutazione e una proposta chiara di lavoro.</p>
+          <p class="contact-box__meta">Studio: <a href="https://www.google.com/maps/search/?api=1&amp;query=Parma" target="_blank" rel="noopener">Corso Garibaldi 18, 43121 Parma (PR)</a></p>
+        </div>
+        <div class="contact-box__actions">
+          <a class="btn btn--light" href="mailto:segreteria@esempio-studio.it?subject=Richiesta%20consulenza">Scrivici: segreteria@esempio-studio.it</a>
+          <a class="btn btn--outline" style="color:var(--cream);border-color:var(--blush)" href="tel:+390521000000">Segreteria: +39 0521 000 000</a>
+          <a class="btn btn--outline" style="color:var(--cream);border-color:var(--blush)" href="https://www.linkedin.com/" target="_blank" rel="noopener">Profilo LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap site-footer__grid">
+    <div class="site-footer__brand">
+      <img src="img/logo-light.svg" alt="Logo Studio Bianchi & Partners" width="44" height="44" loading="lazy">
+      <div class="site-footer__legal">
+        <p>© Studio Bianchi &amp; Partners — Sito Demo Open Source</p>
+        <p>Corso Garibaldi 18, 43121 Parma (PR) · P.IVA IT00000000000 · Iscrizione Ordine n. 0000</p>
+        <p>PEC: <a href="mailto:pec@pec.esempio-studio.it">pec@pec.esempio-studio.it</a></p>
+      </div>
+    </div>
+    <p><a href="privacy.html">Privacy e cookie</a></p>
+  </div>
+</footer>
+
+<div class="case-modal" id="case-modal" hidden role="dialog" aria-modal="true" aria-labelledby="case-title">
+  <div class="case-modal__backdrop"></div>
+  <div class="case-modal__dialog">
+    <div class="case-modal__head">
+      <div>
+        <span class="eyebrow" data-case-meta></span>
+        <h2 class="section-title" id="case-title" data-case-title></h2>
+      </div>
+      <button type="button" class="case-modal__close" data-case-close aria-label="Chiudi caso studio">&times;</button>
+    </div>
+    <img class="case-modal__img" data-case-img alt="" width="800" height="500">
+    <div class="case-modal__details">
+      <div><strong>Contesto e sfida</strong><p data-case-challenge></p></div>
+      <div><strong>Soluzione adottata</strong><p data-case-solution></p></div>
+      <div><strong>Risultato</strong><p data-case-result></p></div>
+    </div>
+    <a class="btn btn--primary" href="#contatti" data-case-cta>Richiedi una consulenza simile</a>
+  </div>
+</div>
+
+<script src="dati.js"></script>
+<script src="tema-demo.js"></script>
+<script src="accessibilita.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
