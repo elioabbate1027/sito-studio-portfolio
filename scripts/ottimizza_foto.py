@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Ridimensiona automaticamente le foto reali (prodotti, macchinari, ricambi,
-stabilimento) inserite in img/ per mantenerle leggere e veloci sul web.
+"""Ridimensiona automaticamente le foto reali (progetti, studio, portfolio)
+inserite in img/ per mantenerle leggere e veloci sul web.
 
 Uso:
   python3 scripts/ottimizza_foto.py

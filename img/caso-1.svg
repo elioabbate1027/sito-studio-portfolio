@@ -4,5 +4,5 @@
   <path d="M120 340L280 200l110 95 140-135 150 180" fill="none" stroke="#8a6d3b" stroke-opacity="0.45" stroke-width="2.5"/>
   <circle cx="530" cy="160" r="34" fill="none" stroke="#1f2421" stroke-opacity="0.3" stroke-width="2"/>
   <text x="400" y="385" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#1f2421">Ristrutturazione Societaria</text>
-  <text x="400" y="420" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" letter-spacing="2.5" fill="#8a6d3b">CONSULENZA · PROGETTO DEMO</text>
+  <text x="400" y="420" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" letter-spacing="2.5" fill="#6d542b">CONSULENZA · PROGETTO DEMO</text>
 </svg>

@@ -131,7 +131,7 @@
       mSolution.textContent = item.soluzione;
       mResult.textContent = item.risultato;
       modal.hidden = false;
-      document.querySelectorAll("header, main, footer").forEach((el) => { el.inert = true; });
+      document.querySelectorAll("a.skip, header, main, footer").forEach((el) => { el.inert = true; });
       document.documentElement.classList.add("is-locked");
       closeBtn.focus();
     }
@@ -139,7 +139,7 @@
     function closeCase(restoreFocus = true) {
       if (modal.hidden) return;
       modal.hidden = true;
-      document.querySelectorAll("header, main, footer").forEach((el) => { el.inert = false; });
+      document.querySelectorAll("a.skip, header, main, footer").forEach((el) => { el.inert = false; });
       document.documentElement.classList.remove("is-locked");
       if (restoreFocus && lastTrigger && lastTrigger.focus) lastTrigger.focus();
     }

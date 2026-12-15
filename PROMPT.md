@@ -29,5 +29,5 @@ Chiedi in modo ordinato:
    - Se l'utente ha aggiunto foto reali in `img/`, esegui `python3 scripts/ottimizza_foto.py`.
 
 ### Fase 3 — Verifica finale
-- Controlla con `node --check dati.js app.js accessibilita.js` che non ci siano errori JS.
+- Controlla con `node --check dati.js app.js accessibilita.js tema-demo.js` che non ci siano errori JS.
 - Verifica che i filtri per categoria e il modale dei casi studio funzionino correttamente.
