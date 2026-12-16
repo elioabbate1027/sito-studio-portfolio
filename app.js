@@ -86,11 +86,14 @@
   const menuBtn = document.querySelector("[data-menu-toggle]");
   const menu = document.getElementById("menu");
   if (menuBtn && menu) {
+    /* il menu copre la pagina: il contenuto sotto non deve restare raggiungibile */
+    const sfondo = document.querySelectorAll("a.skip, main, footer");
     const closeMenu = () => {
       menu.hidden = true;
       menuBtn.setAttribute("aria-expanded", "false");
       menuBtn.setAttribute("aria-label", "Apri il menu");
       document.documentElement.classList.remove("is-menu-open");
+      sfondo.forEach((el) => { el.inert = false; });
     };
     menuBtn.addEventListener("click", () => {
       const opening = menu.hidden;
@@ -98,6 +101,7 @@
       menuBtn.setAttribute("aria-expanded", String(opening));
       menuBtn.setAttribute("aria-label", opening ? "Chiudi il menu" : "Apri il menu");
       document.documentElement.classList.toggle("is-menu-open", opening);
+      sfondo.forEach((el) => { el.inert = opening; });
     });
     menu.querySelectorAll("a").forEach((a) => a.addEventListener("click", closeMenu));
     window.matchMedia("(min-width: 1021px)").addEventListener("change", (e) => { if (e.matches && !menu.hidden) closeMenu(); });

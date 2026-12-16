@@ -5,6 +5,8 @@ inserite in img/ per mantenerle leggere e veloci sul web.
 Uso:
   python3 scripts/ottimizza_foto.py
   python3 scripts/ottimizza_foto.py --dry-run
+
+Le immagini vengono sovrascritte in img/: fai una copia prima di lanciare lo script.
 """
 
 from __future__ import annotations
@@ -29,7 +31,8 @@ except ImportError:
 HAS_SIPS = shutil.which("sips") is not None
 
 
-def optimize_image(path: Path) -> None:
+def optimize_image(path: Path) -> bool:
+    """Ridimensiona la foto. Restituisce False se non e' stato possibile."""
     if HAS_PIL:
         with Image.open(path) as img:
             img = ImageOps.exif_transpose(img)
@@ -43,15 +46,18 @@ def optimize_image(path: Path) -> None:
                     img = img.convert("RGB")
                 save_kwargs["quality"] = 84
             img.save(path, **save_kwargs)
-        return
+        return True
 
     if HAS_SIPS:
-        subprocess.run(
+        esito = subprocess.run(
             ["sips", "--resampleWidth", str(MAX_WIDTH), str(path)],
             stdout=subprocess.DEVNULL,
             stderr=subprocess.DEVNULL,
             check=False,
         )
+        return esito.returncode == 0
+
+    return False
 
 
 def main() -> int:
@@ -72,14 +78,18 @@ def main() -> int:
 
     backend = "Pillow" if HAS_PIL else ("sips (macOS)" if HAS_SIPS else "nessun ridimensionamento disponibile (installa Pillow)")
     print(f"Modalità immagini: {backend}")
+    if not HAS_PIL and not HAS_SIPS:
+        print("Attenzione: nessuna foto verra' ridimensionata, quindi nessuna sara' piu' leggera. Installa Pillow.")
 
     for f in files:
         rel = f.relative_to(ROOT)
         if args.dry_run:
             print(f"[dry-run] {rel}")
         else:
-            optimize_image(f)
-            print(f"Ottimizzata: {rel}")
+            if optimize_image(f):
+                print(f"Ottimizzata: {rel}")
+            else:
+                print(f"Non modificata, nessun ridimensionamento disponibile: {rel}")
 
     return 0
 
