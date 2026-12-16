@@ -7,6 +7,7 @@ Template statico open source (HTML, CSS, JavaScript vanilla) pensato per **studi
 ## Caratteristiche principali
 - **Struttura per professionisti:** aree di competenza, **casi studio / progetti filtrabili per categoria** con scheda modale (*Sfida, Soluzione, Risultato*), sezione Team/Chi sono, Metodo di lavoro in 3 fasi e contatti con PEC/Albo.
 - **Zero dipendenze / zero tracker:** 100% file statici, font locali in [`font/`](font/), nessun cookie di profilazione.
+- **Un solo posto per nome e contatti (`compila.js`):** i valori in [`dati.js`](dati.js) — nome, indirizzo, telefono, PEC, albo — sono riportati in tutte le pagine da [`compila.js`](compila.js): non serve ricopiarli nell'HTML.
 - **Selettore Tema demo (`tema-demo.js`):** 4 palette editoriali (WCAG AA) e 3 stili tipografici con pulsante *"Copia CSS :root"* (disattivabile con `demoTema: false` in [`dati.js`](dati.js)).
 - **Pannello Accessibilità locale (`accessibilita.js`):** dimensione testo, alto contrasto, riduci animazioni, evidenzia link (disattivabile con `accessibilitaWidget: false`).
 - **Foto reali pronte per il web:** aggiungi le foto dei tuoi progetti o dello studio in [`img/`](img/) ed esegui `python3 scripts/ottimizza_foto.py`.
