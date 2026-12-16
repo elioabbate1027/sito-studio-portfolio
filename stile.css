@@ -240,6 +240,11 @@ html.a11y-contrast{
 html.a11y-no-motion *,html.a11y-no-motion *::before,html.a11y-no-motion *::after{
   animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important;
 }
+/* Stessa riduzione, ma quando la chiede il sistema operativo invece del pannello Accessibilità */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
 html.a11y-links a{text-decoration:underline !important;text-underline-offset:3px !important;text-decoration-thickness:2px !important}
 html.a11y-links a:focus-visible,html.a11y-links button:focus-visible{outline:3px solid currentColor !important;outline-offset:3px !important}
 

@@ -26,7 +26,9 @@ python3 -m http.server 8000
 ```
 
 ## Licenza
-Distribuito con licenza [MIT](LICENSE).
+Distribuito con licenza [MIT](LICENSE) per il codice.
+I font in [`font/`](font/) sono di terze parti e usano la SIL Open Font License 1.1:
+vedi [`font/LICENZE-FONT.txt`](font/LICENZE-FONT.txt).
 
 ---
 

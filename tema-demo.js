@@ -260,9 +260,11 @@
 
     const copyBtn = panel.querySelector(".demo-tema__copy");
     copyBtn.addEventListener("click", () => {
-      try { navigator.clipboard.writeText(buildCssSnippet()).catch(() => {}); } catch (_) {}
-      copyBtn.textContent = "CSS copiato!";
-      setTimeout(() => { copyBtn.textContent = "Copia CSS :root"; }, 2200);
+      const esito = (ok) => {
+        copyBtn.textContent = ok ? "CSS copiato!" : "Copia non riuscita: seleziona il CSS a mano";
+        setTimeout(() => { copyBtn.textContent = "Copia CSS :root"; }, ok ? 2200 : 4500);
+      };
+      try { navigator.clipboard.writeText(buildCssSnippet()).then(() => esito(true), () => esito(false)); } catch (_) { esito(false); }
     });
 
     document.addEventListener("keydown", (e) => {
