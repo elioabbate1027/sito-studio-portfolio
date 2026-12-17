@@ -144,6 +144,7 @@
     const map = {
       "#1f2421": pal.vars["--bordeaux"],
       "#8a6d3b": pal.vars["--wine"],
+      "#6d542b": pal.vars["--mauve"],
       "#efeae1": pal.vars["--flour"],
       "#e8e2d5": pal.vars["--blush"],
       "#faf8f5": pal.vars["--cream"],

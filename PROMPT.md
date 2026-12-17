@@ -47,6 +47,7 @@ Chiedi in modo ordinato:
 6. **`img/`**: se l'utente aggiunge foto reali, esegui `python3 scripts/ottimizza_foto.py` (le immagini vengono sovrascritte: avvisa di fare una copia prima).
 
 ### Fase 3 — Verifica finale
+- **Non deve restare traccia del demo:** cerca in tutte le pagine (anche con `grep -ri`) la parola "Demo", i nomi fittizi del template, `000000`, `esempio-`, `elioabbate1027.github.io` e i link social generici `https://github.com/` e `https://www.linkedin.com/`. Finché ne trovi uno, il sito non è pronto.
 - `node --check` su **tutti** i file JS: `dati.js app.js tema-demo.js accessibilita.js compila.js orari.js`.
 - Controlla che ogni file locale referenziato esista (immagini, `stile.css`, gli script).
 - Verifica che il JSON-LD sia ancora JSON valido.

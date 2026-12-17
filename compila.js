@@ -32,8 +32,6 @@
     ["https://www.linkedin.com/", ATTIVITA.linkedinHref],
   ].filter(function (coppia) { return coppia[0] && coppia[1] && coppia[0] !== coppia[1]; });
 
-  if (!COPPIE.length) return;
-
   const ATTRIBUTI = ["href", "alt", "aria-label", "title", "content", "placeholder"];
 
   function cambia(testo) {

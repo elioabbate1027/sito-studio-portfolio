@@ -86,14 +86,17 @@
   const menuBtn = document.querySelector("[data-menu-toggle]");
   const menu = document.getElementById("menu");
   if (menuBtn && menu) {
-    /* il menu copre la pagina: il contenuto sotto non deve restare raggiungibile */
-    const sfondo = document.querySelectorAll("a.skip, main, footer");
+    /* il menu copre la pagina: il contenuto sotto non deve restare raggiungibile.
+       I selettori si leggono a ogni apertura perché il pannello Tema e quello
+       Accessibilità vengono creati dopo questo script. */
+    const SFONDO = "a.skip, main, footer, .a11y-widget, .demo-tema";
+    const inertSfondo = (on) => document.querySelectorAll(SFONDO).forEach((el) => { el.inert = on; });
     const closeMenu = () => {
       menu.hidden = true;
       menuBtn.setAttribute("aria-expanded", "false");
       menuBtn.setAttribute("aria-label", "Apri il menu");
       document.documentElement.classList.remove("is-menu-open");
-      sfondo.forEach((el) => { el.inert = false; });
+      inertSfondo(false);
     };
     menuBtn.addEventListener("click", () => {
       const opening = menu.hidden;
@@ -101,7 +104,7 @@
       menuBtn.setAttribute("aria-expanded", String(opening));
       menuBtn.setAttribute("aria-label", opening ? "Chiudi il menu" : "Apri il menu");
       document.documentElement.classList.toggle("is-menu-open", opening);
-      sfondo.forEach((el) => { el.inert = opening; });
+      inertSfondo(opening);
     });
     menu.querySelectorAll("a").forEach((a) => a.addEventListener("click", closeMenu));
     window.matchMedia("(min-width: 1021px)").addEventListener("change", (e) => { if (e.matches && !menu.hidden) closeMenu(); });
