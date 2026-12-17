@@ -282,6 +282,8 @@ html.a11y-links a:focus-visible,html.a11y-links button:focus-visible{outline:3px
   body { background: #fff; font-size: 12pt; }
   .site-header, .menu, .demo-tema, .a11y-widget, .skip, #avviso, .scelta-mappa, .pager, .filters, [role="dialog"], button { display: none !important; }
   body, body * { color: #000 !important; -webkit-text-fill-color: #000 !important; background: transparent !important; background-image: none !important; box-shadow: none !important; }
+  /* la comparsa legata allo scorrimento resterebbe a metà su carta: la disattivo */
+  body, body * { animation: none !important; opacity: 1 !important; transform: none !important; }
   a { text-decoration: underline; }
   a[href^="http"]::after, a[href^="mailto"]::after, a[href^="tel"]::after { content: " (" attr(href) ")"; font-size: 10pt; word-break: break-all; }
   .section-title, h1, h2, h3 { break-after: avoid; }
@@ -302,7 +304,7 @@ html.a11y-links a:focus-visible,html.a11y-links button:focus-visible{outline:3px
     }
   }
 }
-@keyframes comparsa { from { opacity: .25; transform: translateY(36px); } to { opacity: 1; transform: none; } }
+@keyframes comparsa { from { opacity: 0; transform: translateY(36px); } to { opacity: 1; transform: none; } }
 
 /* ---------- orari di apertura e stato "aperto ora" ---------- */
 
