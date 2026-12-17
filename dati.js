@@ -13,6 +13,7 @@ const ATTIVITA = Object.freeze({
   indirizzo: "Corso Garibaldi 18, 43121 Parma (PR)",
   telefonoDisplay: "+39 0521 000 000",
   telefonoHref: "tel:+390521000000",
+  whatsappHref: "", // metti il link wa.me (es. "https://wa.me/390521000000") per far comparire il pulsante WhatsApp nei contatti
   email: "segreteria@esempio-studio.it",
   pec: "pec@pec.esempio-studio.it",
   piva: "IT00000000000",
@@ -116,4 +117,21 @@ const METODO = [
   { passo: "01", titolo: "Colloquio conoscitivo", testo: "Ascoltiamo esigenze, obiettivi e vincoli per definire subito il perimetro dell'incarico." },
   { passo: "02", titolo: "Proposta chiara", testo: "Presentiamo un piano operativo con fasi, tempi stimati e compenso trasparente." },
   { passo: "03", titolo: "Esecuzione e supporto", testo: "Seguiamo ogni passaggio con aggiornamenti periodici e un unico referente dedicato." },
+];
+
+/* Orari di apertura (indice 0 = domenica, come Date#getDay).
+   Le fasce sono in minuti dalla mezzanotte: 540 = 09:00, 1140 = 19:00. */
+const OPENING_HOURS = Object.freeze([
+  { name: "Domenica", short: "Dom", ranges: [] },
+  { name: "Lunedì", short: "Lun", ranges: [[540, 780], [900, 1140]] },
+  { name: "Martedì", short: "Mar", ranges: [[540, 780], [900, 1140]] },
+  { name: "Mercoledì", short: "Mer", ranges: [[540, 780], [900, 1140]] },
+  { name: "Giovedì", short: "Gio", ranges: [[540, 780], [900, 1140]] },
+  { name: "Venerdì", short: "Ven", ranges: [[540, 780], [900, 1140]] },
+  { name: "Sabato", short: "Sab", ranges: [] },
+]);
+
+/* Chiusure straordinarie (ferie, festivi): lo stato "Aperto ora" ne tiene conto.
+   Formato: { da: "AAAA-MM-GG", a: "AAAA-MM-GG", motivo: "ferie estive" }  (se è un solo giorno basta "da"). */
+const CHIUSURE = [
 ];

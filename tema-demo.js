@@ -81,6 +81,31 @@
         "--cream-deep": "#f0f0f0",
       },
     },
+    {
+      id: "notte-bronzo",
+      nome: "Notte Bronzo",
+      scheme: "dark",
+      vars: {
+        "--cream": "#12100e",
+        "--flour": "#1b1815",
+        "--line": "#322d27",
+        "--bordeaux": "#221f1b",
+        "--wine": "#d3a95f",
+        "--mauve": "#a39787",
+        "--text-2": "#cdc4b7",
+        "--ink": "#f1ece4",
+        "--ink-soft": "#ddd5c9",
+        "--blush": "#e8ded0",
+        "--blush-2": "#2a2620",
+        "--cream-light": "#1b1916",
+        "--cream-deep": "#0b0a08",
+        /* nel tema scuro i pannelli sono scuri: il testo sopra non può essere --cream */
+        "--on-dark": "#f6f1e9",
+        "--surface-strong": "#090807",
+        "--chip-bg": "#e8ded0",
+        "--aperto": "#8fe0ae",
+      },
+    },
   ];
 
   const FONTS = [
@@ -167,6 +192,8 @@
     currentPalette = pal;
     const root = document.documentElement;
     Object.entries(pal.vars).forEach(([k, v]) => root.style.setProperty(k, v));
+    /* fa combaciare scrollbar, campi e menu di sistema con la palette scelta */
+    root.style.colorScheme = pal.scheme === "dark" ? "dark" : "light";
     root.style.setProperty("--f-display", fnt.display);
     root.style.setProperty("--f-body", fnt.body);
     const metaTheme = document.querySelector('meta[name="theme-color"]');
@@ -179,6 +206,7 @@
     const pal = PALETTES.find((p) => p.id === state.palette) || PALETTES[0];
     const fnt = FONTS.find((f) => f.id === state.font) || FONTS[0];
     const lines = Object.entries(pal.vars).map(([k, v]) => `  ${k}: ${v};`);
+    lines.push(`  color-scheme: ${pal.scheme === "dark" ? "dark" : "light"};`);
     lines.push(`  --f-display: ${fnt.display};`);
     lines.push(`  --f-body: ${fnt.body};`);
     return `:root {\n${lines.join("\n")}\n}`;
