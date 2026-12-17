@@ -11,7 +11,7 @@ Template statico open source (HTML, CSS, JavaScript vanilla) pensato per **studi
 - **Palette scura, stampa e condivisione:** nel pannello *Tema demo* c'è anche una palette notte con contrasti verificati; `@media print` fa uscire la pagina in bianco e nero senza menu e pannelli; il pulsante *Condividi* usa la condivisione nativa del telefono.
 - **Intervista AI aggiornata:** [`PROMPT.md`](PROMPT.md), [`CLAUDE.md`](CLAUDE.md) e [`AGENTS.md`](AGENTS.md) guidano l'assistente sulle domande da fare (dati, orari, WhatsApp, dominio di pubblicazione, immagini) e su cosa aggiornare, dati strutturati e anteprima delle condivisioni compresi. Per le immagini ti indirizza alla pagina `strumenti/anteprima.html`, che le crea con un pulsante.
 - **Orari e WhatsApp:** orari, chiusure straordinarie e scritta *Aperto ora* si gestiscono da [`dati.js`](dati.js) (`OPENING_HOURS`, `CHIUSURE`); mettendo un indirizzo in `whatsappHref` compare il pulsante WhatsApp nei contatti.
-- **Selettore Tema demo (`tema-demo.js`):** 4 palette editoriali (WCAG AA) e 3 stili tipografici con pulsante *"Copia CSS :root"* (disattivabile con `demoTema: false` in [`dati.js`](dati.js)).
+- **Selettore Tema demo (`tema-demo.js`):** 4 palette editoriali (WCAG AA), 3 stili tipografici e 3 forme degli angoli con pulsante *"Copia CSS :root"* (disattivabile con `demoTema: false` in [`dati.js`](dati.js)).
 - **Pannello Accessibilità locale (`accessibilita.js`):** dimensione testo, alto contrasto, riduci animazioni, evidenzia link (disattivabile con `accessibilitaWidget: false`).
 - **Foto reali pronte per il web:** aggiungi le foto dei tuoi progetti o dello studio in [`img/`](img/) ed esegui `python3 scripts/ottimizza_foto.py`.
 
