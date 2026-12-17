@@ -2,7 +2,7 @@
 
 Template statico open source (HTML, CSS, JavaScript vanilla) pensato per **studi professionali** (avvocati, commercialisti, architetti, consulenti) e **portfolio personali** — pronto per essere personalizzato a mano oppure **direttamente da un'AI** (Claude, ChatGPT, Antigravity, Cursor).
 
-- **Demo live (GitHub Pages):** https://elioabbate1027.github.io/sito-studio-portfolio/
+- **Demo live (GitHub Pages):** https://elioabbate1027.github.io/sito-studio-professionale/
 
 ## Caratteristiche principali
 - **Struttura per professionisti:** aree di competenza, **casi studio / progetti filtrabili per categoria** con scheda modale (*Sfida, Soluzione, Risultato*), sezione Team/Chi sono, Metodo di lavoro in 3 fasi e contatti con PEC/Albo.
@@ -18,8 +18,8 @@ Template statico open source (HTML, CSS, JavaScript vanilla) pensato per **studi
 ## Come usarlo con l'AI
 1. Clona il repository:
    ```bash
-   git clone https://github.com/elioabbate1027/sito-studio-portfolio.git
-   cd sito-studio-portfolio
+   git clone https://github.com/elioabbate1027/sito-studio-professionale.git
+   cd sito-studio-professionale
    ```
 2. Apri la cartella con la tua AI preferita e chiedi:
    > *"Leggi `PROMPT.md` e personalizza questo sito per il mio studio / portfolio."*
@@ -52,5 +52,5 @@ vedi [`font/LICENZE-FONT.txt`](font/LICENZE-FONT.txt).
 |---|---|---|
 | **Attività locali, negozi, ristoranti e laboratori** | [sito-della-tua-attivita](https://github.com/elioabbate1027/sito-della-tua-attivita) | [Demo](https://elioabbate1027.github.io/sito-della-tua-attivita/) |
 | **Aziende & Industrie B2B** | [sito-azienda-b2b](https://github.com/elioabbate1027/sito-azienda-b2b) | [Demo](https://elioabbate1027.github.io/sito-azienda-b2b/) |
-| **Studi Professionali & Casi Studio** *(questo repo)* | [sito-studio-portfolio](https://github.com/elioabbate1027/sito-studio-portfolio) | [Demo](https://elioabbate1027.github.io/sito-studio-portfolio/) |
+| **Studi Professionali & Casi Studio** *(questo repo)* | [sito-studio-professionale](https://github.com/elioabbate1027/sito-studio-professionale) | [Demo](https://elioabbate1027.github.io/sito-studio-professionale/) |
 | **Portfolio Personale** | [sito-portfolio-personale](https://github.com/elioabbate1027/sito-portfolio-personale) | [Demo](https://elioabbate1027.github.io/sito-portfolio-personale/) |
